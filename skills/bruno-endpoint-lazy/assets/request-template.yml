@@ -1,0 +1,24 @@
+info:
+  name: "{{requestName}}"
+  type: http
+  seq: {{seq}}
+
+http:
+  method: "{{method}}"
+  url: "{{baseUrl}}/api/{{path}}"
+  params: []
+  body:
+    type: json
+    data: |-
+      {}
+  auth:
+    type: apikey
+    key: apikey
+    value: "{{apiKey}}"
+    placement: header
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
